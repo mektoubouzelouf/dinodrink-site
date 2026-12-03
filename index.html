@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DinoDrink · La boisson sans (énergie) fossile</title>
+<meta name="description" content="DinoDrink, le soda aux six humeurs : eau volcanique, vrais fruits, zéro plastique.">
+<meta name="theme-color" content="#161A13">
+<link rel="preload" href="assets/fonts/mochiypopone.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <div class="nav-l">
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M1 1h18M1 7h18M1 13h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <a class="l" href="#boutique">Boutique</a>
+    <a class="l" href="#humeurs">Les humeurs</a>
+    <a class="l" href="#concept">Le concept</a>
+  </div>
+  <a class="logo-l" href="index.html"><img class="logo" src="assets/svg/logo.svg" alt="DinoDrink, retour à l’accueil" width="244" height="84"></a>
+  <div class="nav-r">
+    <a class="l" href="#bande">La bande</a>
+    <button class="cart" type="button" aria-haspopup="dialog" aria-controls="drawer"><span class="t">Panier</span><b aria-live="polite"><span class="sr">articles : </span><span data-count>0</span></b></button>
+  </div>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Menu principal">
+  <button class="x" type="button" aria-label="Fermer le menu">×</button>
+  <a href="#boutique">Boutique</a><a href="#humeurs">Les humeurs</a><a href="#concept">Le concept</a><a href="#bande">La bande</a>
+</nav>
+<main id="contenu">
+<section class="hero" data-hero3d aria-labelledby="h1">
+  <img class="bg" src="assets/img/land.webp" alt="" width="2400" height="1508" fetchpriority="high">
+  <h1 id="h1" class="sr">DinoDrink, la boisson sans (énergie) fossile</h1>
+  <p class="word" aria-hidden="true"><span>DinoDrink</span></p>
+  <div class="cans">
+    <a class="hc l" href="produit.html#amour" data-hero-can data-h="amour" data-tilt="-11" data-yaw="-12" data-z="-200" data-side="left" style="--t:-11deg"><img src="assets/img/amour_face.webp" alt="Canette Amour" width="560" height="1260"></a>
+    <a class="hc c" href="produit.html#surprise" data-hero-can data-h="surprise" data-tilt="0" data-yaw="0" data-z="0" data-side="right" style="--t:0deg"><img src="assets/img/surprise_face.webp" alt="Canette Surprise" width="560" height="1260"></a>
+    <a class="hc r" href="produit.html#joie" data-hero-can data-h="joie" data-tilt="12" data-yaw="12" data-z="-200" data-side="right" style="--t:12deg"><img src="assets/img/joie_face.webp" alt="Canette Joie" width="560" height="1260"></a>
+  </div>
+  <a class="scroll-cue" href="#humeurs"><span class="mouse" aria-hidden="true"></span>Scroll pour découvrir</a>
+</section>
+
+<section class="hum" id="humeurs" data-forme="flamme" style="--a:#B52135;--b:#7C1A12" aria-labelledby="hum-t">
+  <p class="ghost" aria-hidden="true" data-ghost>Colère</p>
+  <div class="shapes" aria-hidden="true"><i class="sh on" data-s="colere" style="--r:1;--ar:0.685"></i><i class="sh" data-s="amour" style="--r:0.706;--ar:1.127"></i><i class="sh" data-s="peur" style="--r:0.908;--ar:0.875"></i><i class="sh" data-s="joie" style="--r:0.774;--ar:1.005"></i><i class="sh" data-s="surprise" style="--r:0.69;--ar:1.048"></i><i class="sh" data-s="fatigue" style="--r:0.521;--ar:1.000"></i></div>
+  <div class="hum-in">
+    <div class="hum-txt swap">
+      <p class="label"><span data-idx>01</span> / 06 · Humeur</p>
+      <h2 id="hum-t" data-nom>Colère</h2>
+      <p class="q"><span data-q>Envie de tout casser ?</span><br><span data-cri>RAAAWR !</span></p>
+      <p class="g" data-gouts>Fraise, grenadine, citron et une pointe de piment.</p>
+      <div class="row">
+        <button class="btn btn-cream" type="button" data-add-unit>Ajouter · <span class="nb" data-prix="unite">2,50 €</span></button>
+        <a class="btn btn-glass" href="produit.html#colere-pack" data-pack-link>Pack x6 · <span class="nb" data-prix="pack">13,90 €</span></a>
+      </div>
+    </div>
+    <div class="hum-can can3d" id="can-hum" data-can3d data-h="colere" data-tilt="8" data-elev="9" role="img" aria-label="Canette Colère en 3D, fais-la tourner en la faisant glisser"><img src="assets/img/colere_face.webp" alt="" width="560" height="1260"></div>
+    <ul class="hum-list" aria-label="Choisir une humeur"><li><button type="button" data-h="colere" aria-pressed="true" style="--d:#F0283A"><span>Colère</span><i></i></button></li><li><button type="button" data-h="amour" aria-pressed="false" style="--d:#E6007E"><span>Amour</span><i></i></button></li><li><button type="button" data-h="peur" aria-pressed="false" style="--d:#6A2BE8"><span>Peur</span><i></i></button></li><li><button type="button" data-h="joie" aria-pressed="false" style="--d:#FFB000"><span>Joie</span><i></i></button></li><li><button type="button" data-h="surprise" aria-pressed="false" style="--d:#2BE01A"><span>Surprise</span><i></i></button></li><li><button type="button" data-h="fatigue" aria-pressed="false" style="--d:#16E0B0"><span>Fatigue</span><i></i></button></li></ul>
+  </div>
+  <div class="slide">
+    <label class="sr" for="slider">Changer d’humeur</label>
+    <input id="slider" type="range" min="0" max="5" step="0.001" value="0" aria-valuetext="Colère">
+    <p aria-hidden="true">Glisse pour changer l’humeur</p>
+  </div>
+</section>
+
+<section class="concept" id="concept" aria-labelledby="concept-t">
+  <p class="ghost" aria-hidden="true">Recette</p>
+  <div class="wrap concept-in">
+    <div class="concept-can can3d" id="can-concept" data-can3d data-h="peur" data-tilt="22" data-yaw="130" data-elev="6" role="img" aria-label="Dos de la canette Peur en 3D, avec la liste des ingrédients"><img src="assets/img/peur_dos_ingredients.webp" alt="" width="560" height="1260" loading=lazy decoding=async></div>
+    <div>
+      <p class="label">Le concept</p>
+      <h2 id="concept-t">Quatre ingrédients, Zéro triche.</h2>
+      <ol class="steps"><li><span class="pic"><img src="assets/svg/p_volcan.svg" alt="" width="40" height="40" loading="lazy"></span><div><small>01</small><h3>L’eau volcanique</h3><p>Naturellement gazeuse : les bulles sortent de la source, pas d’une usine.</p></div></li><li><span class="pic"><img src="assets/svg/p_canne.svg" alt="" width="40" height="40" loading="lazy"></span><div><small>02</small><h3>Le sucre de canne bio</h3><p>Juste ce qu’il faut, les fruits font le reste.</p></div></li><li><span class="pic"><img src="assets/svg/p_citron.svg" alt="" width="40" height="40" loading="lazy"></span><div><small>03</small><h3>Le citron bio</h3><p>L’acidité et la fraîcheur, sans acide citrique ajouté.</p></div></li><li><span class="pic"><img src="assets/svg/p_fraise.svg" alt="" width="40" height="40" loading="lazy"></span><div><small>04</small><h3>Les fruits de l’humeur</h3><p>De vrais fruits, qui donnent le goût et la couleur.</p></div></li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="dark fos" aria-labelledby="fos-t">
+  <div class="wrap">
+    <div class="fos-head">
+      <h2 id="fos-t">Un soda classique ?<br>Non, on pense à nos fossiles.</h2>
+      <p>On a viré tout ce qui sentait le pétrole. Voilà ce qui reste dans la canette.</p>
+    </div>
+    <ul class="cards4" style="list-style:none;margin:0;padding:0"><li class="fcard glass-d"><s><span class="sr">Fini : </span>CO₂ industriel</s><strong>Bulles volcaniques</strong></li><li class="fcard glass-d"><s><span class="sr">Fini : </span>Arômes artificiels</s><strong>Vrais fruits</strong></li><li class="fcard glass-d"><s><span class="sr">Fini : </span>Colorants</s><strong>Couleur 100 % fruits</strong></li><li class="fcard glass-d"><s><span class="sr">Fini : </span>Bouteilles plastique</s><strong>Canette alu et carton</strong></li></ul>
+  </div>
+</section>
+
+<section class="shop" id="boutique" aria-labelledby="shop-t">
+  <div class="wrap">
+    <div class="shop-head">
+      <div><p class="label">Boutique</p><h2 id="shop-t">Prends ta dose d’humeur</h2></div>
+      <a class="btn btn-ink" href="produit.html#colere">Tous les produits</a>
+    </div>
+    <div class="offers">
+      <article class="offer">
+        <div class="ph" style="--g1:#1FB3A1;--g2:#0B4A41"><img src="assets/img/fatigue_face.webp" alt="Canette Fatigue" width="560" height="1260" loading=lazy decoding=async></div>
+        <div class="meta"><h3>À l’unité</h3><span class="px nb" data-prix="unite">2,50 €</span><p class="sub">Une humeur, une canette.</p></div>
+        <a class="btn btn-ink" href="produit.html#fatigue-unite">Choisir mon humeur</a>
+      </article>
+      <article class="offer">
+        <div class="ph" style="--g1:#FF0085;--g2:#99004D"><img class="pk" src="assets/img/pack_amour.webp" alt="Pack de six canettes Amour" width="875" height="860" loading="lazy"></div>
+        <div class="meta"><h3>Pack Humeur</h3><span class="px nb" data-prix="pack">13,90 €</span><p class="sub">Une humeur, six canettes.</p></div>
+        <a class="btn btn-ink" href="produit.html#amour-pack">Choisir mon pack</a>
+      </article>
+      <article class="offer">
+        <div class="ph" style="--g1:#1A2117;--g2:#5A4B2E"><span class="badge">Notre best-seller</span><img class="pk" src="assets/img/pack_mix.webp" alt="Pack mix avec les six humeurs" width="875" height="860" loading="lazy"></div>
+        <div class="meta"><h3>Pack Mix x6</h3><span class="px nb" data-prix="mix">14,90 €</span><p class="sub">Les 6 humeurs de DD.</p></div>
+        <a class="btn btn-ink" href="produit.html#colere-mix">Choisir mon pack</a>
+      </article>
+    </div>
+    <p class="ship">Livraison offerte dès <span class="nb" data-prix="franco">35 €</span>. Canettes et carton 100 % recyclables.</p>
+  </div>
+</section>
+
+<div class="night">
+  <section class="reviews" aria-labelledby="rev-t">
+    <div class="wrap">
+      <p class="label">★ 4,9/5 · 1 284 avis</p>
+      <h2 id="rev-t">Ils ont goûté.<br>Ils ont rugi.</h2>
+      <div class="revs" data-revs></div>
+    </div>
+    <div class="lineup" data-line3d><a href="produit.html#fatigue" data-line-can data-h="fatigue" data-tilt="-7" data-yaw="40" style="--t:-7deg" aria-label="Voir la canette Fatigue"><img src="assets/img/fatigue_face.webp" alt="" width="560" height="1260" loading=lazy decoding=async></a><a href="produit.html#surprise" data-line-can data-h="surprise" data-tilt="6" data-yaw="-55" style="--t:6deg" aria-label="Voir la canette Surprise"><img src="assets/img/surprise_face.webp" alt="" width="560" height="1260" loading=lazy decoding=async></a><a href="produit.html#joie" data-line-can data-h="joie" data-tilt="-4" data-yaw="150" style="--t:-4deg" aria-label="Voir la canette Joie"><img src="assets/img/joie_face.webp" alt="" width="560" height="1260" loading=lazy decoding=async></a><a href="produit.html#amour" data-line-can data-h="amour" data-tilt="5" data-yaw="-140" style="--t:5deg" aria-label="Voir la canette Amour"><img src="assets/img/amour_face.webp" alt="" width="560" height="1260" loading=lazy decoding=async></a><a href="produit.html#peur" data-line-can data-h="peur" data-tilt="-6" data-yaw="75" style="--t:-6deg" aria-label="Voir la canette Peur"><img src="assets/img/peur_face.webp" alt="" width="560" height="1260" loading=lazy decoding=async></a><a href="produit.html#colere" data-line-can data-h="colere" data-tilt="5" data-yaw="-20" style="--t:5deg" aria-label="Voir la canette Colère"><img src="assets/img/colere_face.webp" alt="" width="560" height="1260" loading=lazy decoding=async></a></div>
+  </section>
+  <section class="wrap team" id="bande" aria-labelledby="team-t">
+    <div class="team-txt">
+      <p class="label">Qui sommes-nous</p>
+      <h2 id="team-t">Quatre humains, un dino.</h2>
+      <p>Notre mission ? Prouver qu’on peut boire mieux sans plastique, sans pétrole et sans discours culpabilisant. L’écolo, chez nous, c’est pas une leçon de morale : c’est un dino qui se régale.</p>
+      <ul class="chips" style="list-style:none;padding:0" aria-label="L’équipe"><li class="chip">Alyssia</li><li class="chip">Emma</li><li class="chip">Guillaume</li><li class="chip">Clément</li><li class="chip dd" data-dd-chip>+ DD</li></ul>
+      <a class="btn btn-line" href="#bande" style="min-height:52px">Rencontrer la bande</a>
+    </div>
+    <img class="team-dd" src="assets/svg/dd.svg" alt="DD, la mascotte dinosaure, boit une canette à la paille" width="692" height="762" loading="lazy">
+  </section>
+</div>
+
+<section class="faq" aria-labelledby="faq-t">
+  <div class="wrap faq-in">
+    <h2 id="faq-t">Questions de fossiles</h2>
+    <div class="faq-list"><details open><summary>C’est vraiment sans pétrole ?<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Pas de plastique, des bulles d’origine volcanique au lieu de CO₂ industriel, des encres végétales sur la canette. Et non, le pétrole ne vient pas vraiment des dinos (plutôt du plancton et des algues). Mais on garde la blague.</p></div></details><details><summary>Pourquoi de l’eau volcanique ?<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Elle sort de la source déjà pétillante : en traversant les roches volcaniques, l’eau se charge naturellement en gaz et en minéraux. Pas besoin d’ajouter du CO₂ industriel.</p></div></details><details><summary>Il y a combien de sucre ?<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>8,1 g pour 100 ml, soit environ 27 g par canette, et uniquement du sucre de canne bio. C’est environ un quart de moins qu’un soda classique : les fruits font une bonne partie du goût.</p></div></details><details><summary>La canette et le carton, ça se recycle ?<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Oui, les deux. L’aluminium se recycle à l’infini, le clip carton part au tri avec les papiers. Le pack ne contient aucun film ni anneau en plastique.</p></div></details><details><summary>Vous livrez où et comment ?<span class="pm" aria-hidden="true"></span></summary><div class="faq-a"><p>Partout en France métropolitaine, en 48 h, dans un carton recyclé. La livraison est offerte dès 35 € d’achat.</p></div></details></div>
+  </div>
+</section>
+
+<section class="news" aria-labelledby="news-t">
+  <div class="wrap news-in">
+    <div><h2 id="news-t">Rejoins la bande</h2><p>Les nouvelles humeurs et les éditions limitées, avant tout le monde.</p></div>
+    <form class="nl-wrap" novalidate data-nl>
+      <div class="nl">
+        <label class="sr" for="mail">Ton adresse e-mail</label>
+        <input id="mail" name="email" type="email" autocomplete="email" spellcheck="false" placeholder="Ton adresse e-mail" aria-describedby="nl-msg">
+        <button class="btn btn-ink" type="submit">Je m’inscris</button>
+      </div>
+      <p class="nl-msg" id="nl-msg" aria-live="polite">Pas de spam, juste des RAAAWR. Désinscription en un clic.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-top">
+    <a class="brand" href="index.html">
+      <img class="dd" src="assets/svg/dd.svg" alt="" width="96" height="106">
+      <span><img class="wm" src="assets/svg/logo_texte.svg" alt="DinoDrink" width="278" height="59"><p>La boisson sans (énergie) fossile</p></span>
+    </a>
+    <nav class="links" aria-label="Pied de page">
+      <div><a href="index.html#boutique">Boutique</a><a href="index.html#humeurs">Les humeurs</a><a href="index.html#bande">La bande</a></div>
+      <div><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a></div>
+      <div><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Contact</a></div>
+    </nav>
+  </div>
+  <p class="rawr" aria-hidden="true"><span style="--i:0">R</span><span style="--i:1">A</span><span style="--i:2">A</span><span style="--i:3">A</span><span style="--i:4">W</span><span style="--i:5">R</span><span style="--i:6">!</span></p>
+  <p class="legal">© 2026 DinoDrink · Marque fictive, projet étudiant EFET Reims · Aucun dinosaure n’a été mis en canette.</p>
+</footer>
+<div class="toast" role="status" hidden><span data-toast></span><button type="button" data-open-cart>Voir le panier</button></div>
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-in" role="dialog" aria-modal="true" aria-labelledby="dt">
+    <div class="drawer-head"><h2 id="dt">Ton panier</h2><button type="button" data-close aria-label="Fermer le panier">×</button></div>
+    <ul class="items" data-items></ul>
+    <p class="empty" data-empty>Ton panier est vide. Choisis une humeur, DD s’occupe du reste.</p>
+    <div class="total"><span>Total</span><span data-total>0,00 €</span></div>
+    <button class="btn btn-ink" type="button" data-checkout>Passer commande</button>
+    <p class="empty" data-ship></p>
+  </div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script type="importmap">{"imports":{"three":"./js/vendor/three/three.module.min.js"}}</script>
+<script type="module" src="js/can3d.js"></script>
+</body>
+</html>
