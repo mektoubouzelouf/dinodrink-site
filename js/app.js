@@ -18,7 +18,7 @@
     const n = cart.reduce((s, i) => s + i.q, 0), tot = cart.reduce((s, i) => s + i.q * FMT[i.fmt][1], 0);
     $$('[data-count]').forEach(e => e.textContent = n);
     const ul = $('[data-items]');
-    ul.innerHTML = cart.map((it, k) => `<li><img src="assets/img/${it.fmt === 'mix' ? 'pack_mix' : it.fmt === 'pack' ? 'camion' : it.h + '_face'}.webp" alt=""><div><b>${esc(label(it))}</b><span>${it.q} × ${eur(FMT[it.fmt][1])}</span></div><button class="btn btn-line" style="color:var(--ink);border-color:var(--ink);min-height:36px;padding:0 12px" type="button" data-rm="${k}" aria-label="Retirer ${esc(label(it))}">Retirer</button></li>`).join('');
+    ul.innerHTML = cart.map((it, k) => `<li><img src="assets/img/${it.fmt === 'mix' ? 'camion' : it.fmt === 'pack' ? 'pack_' + it.h : it.h + '_face'}.webp" alt=""><div><b>${esc(label(it))}</b><span>${it.q} × ${eur(FMT[it.fmt][1])}</span></div><button class="btn btn-line" style="color:var(--ink);border-color:var(--ink);min-height:36px;padding:0 12px" type="button" data-rm="${k}" aria-label="Retirer ${esc(label(it))}">Retirer</button></li>`).join('');
     $('[data-empty]').hidden = cart.length > 0;
     $('[data-total]').textContent = eur(tot);
     $('[data-checkout]').hidden = !cart.length;
@@ -165,8 +165,8 @@
     const setMain = () => {
       const m = $('[data-main]'), x = H[h], box = $('#can-pdp');
       box.classList.toggle('is-mix', fmt === 'mix');
-      if (fmt === 'mix') { m.src = 'assets/img/pack_mix.webp'; m.alt = 'Pack mix avec les six humeurs'; m.classList.add('wide'); return; }
-      m.classList.remove('wide');
+      if (fmt === 'mix') { m.src = 'assets/img/camion.webp'; m.alt = 'Pack mix DinoDrink : le camion avec les six humeurs'; m.classList.add('wide', 'truck'); return; }
+      m.classList.remove('wide', 'truck');
       m.src = `assets/img/${h}_${view}.webp`; m.alt = `Canette ${x.nom}, ${VUES.find(v => v[0] === view)[1]}`;
     };
     const price = () => fmt === 'unite' ? D.prix.unite : fmt === 'mix' ? D.prix.mix : D.prix.pack;
@@ -198,7 +198,7 @@
       document.dispatchEvent(new Event('dd:bars'));
       $('[data-liste]').textContent = x.liste;
       $('[data-nut]').innerHTML = D.nutrition.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('');
-      const pi = $('[data-packimg]'); pi.alt = `Pack humeur ${x.nom} : six canettes dans le camion DinoDrink`;
+      const pi = $('[data-packimg]'); pi.src = `assets/img/pack_${h}.webp`; pi.alt = `Pack de six canettes ${x.nom}`;
       $('[data-revlabel]').textContent = `★ ${x.note_avis}/5 · ${x.nb_avis} avis sur la ${x.nom}`.replace('sur la Amour', 'sur l’Amour');
       $('[data-rail]').innerHTML = x.avis.concat(D.avisAccueil.slice(1, 2).map(a => [a[0], a[1], a[2], 5])).map(([t, a, w, s]) => `<figure class="rev glass-c" style="margin:0"><span class="stars" aria-label="${s} étoiles sur 5">${'★'.repeat(s)}${'☆'.repeat(5 - s)}</span><blockquote style="margin:0"><q>${esc(t)}</q></blockquote><figcaption><cite>${esc(a)} · ${esc(w)}</cite></figcaption></figure>`).join('');
       $('[data-others]').innerHTML = D.ordre.filter(k => k !== h).map(k => { const y = H[k]; return `<a class="ocard" href="#${k}-unite" style="--c1:${y.c1};--c2:${y.c2}"><div class="ph"><img src="assets/img/${k}_face.webp" alt="" width="560" height="1260" loading="lazy"></div><h3>${y.nom}</h3><p>${esc(y.question)}</p><div class="px"><span class="nb">${eur(D.prix.unite)}</span><span class="plus" aria-hidden="true">+</span></div><span class="sr">Voir la canette ${y.nom}</span></a>`; }).join('');
