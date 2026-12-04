@@ -396,6 +396,8 @@ h1,h2,h3{font-family:var(--f-title);font-weight:400;line-height:1.08;letter-spac
 .pack-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
 .pack-in img{width:min(100%,470px);margin:0 auto}
 .pack-in img.truck{position:relative;left:50%;translate:-50% 0;width:min(128%,770px);max-width:none;margin:0}
+.pack-in img.truck{transition:scale .6s var(--ease)}
+@media (hover:hover){.pack-in img.truck:hover{scale:1.06}}
 .packsec h2{font-size:clamp(32px,3.7vw,52px);margin:20px 0 26px}
 .packsec p{font:600 17px/1.5 var(--f-ui);max-width:50ch}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:62px;max-width:600px}
