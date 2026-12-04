@@ -188,7 +188,7 @@ h1,h2,h3{font-family:var(--f-title);font-weight:400;line-height:1.08;letter-spac
 .offer .ph img{position:absolute;inset:0;margin:auto;height:76%;width:auto;filter:drop-shadow(0 22px 20px rgba(0,0,0,.35))}
 .offer .ph img.pk{height:auto;width:82%}
 .truck{translate:12% 0}
-.offer .ph img.truck{width:88%;filter:none}
+.offer .ph img.truck{width:88%;filter:none;scale:1.16;translate:14% 0}
 .badge{position:absolute;top:12px;left:12px;padding:8px 14px;border-radius:99px;background:var(--cream);font:700 12px/1 var(--f-ui);text-transform:uppercase}
 .offer .meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding:22px 8px 20px}
 .offer h3{font-size:clamp(20px,1.75vw,25px)}
